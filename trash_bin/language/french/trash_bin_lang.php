@@ -1,0 +1,21 @@
+<?php
+$lang['trashbin_menu']               = 'Corbeille';
+$lang['trashbin_intro']              = 'Les éléments supprimés sont gardés ici pendant %s jour(s). Clique sur Restaurer pour en récupérer un, ou vide la corbeille pour tout effacer définitivement.';
+$lang['trashbin_filter']             = 'Filtre';
+$lang['trashbin_all_types']          = 'Tous les types';
+$lang['trashbin_retention_label']    = 'Rétention (jours)';
+$lang['trashbin_save']               = 'Enregistrer';
+$lang['trashbin_empty']              = 'Vider la corbeille';
+$lang['trashbin_empty_state']        = 'La corbeille est vide. Les éléments supprimés apparaîtront ici pendant 30 jours.';
+$lang['trashbin_deleted_by']         = 'Supprimé par';
+$lang['trashbin_restore']            = 'Restaurer';
+$lang['trashbin_restored']           = 'Élément restauré.';
+$lang['trashbin_already_restored']   = 'Cet élément a déjà été restauré.';
+$lang['trashbin_unknown_type']       = 'Type d\'entité inconnu.';
+$lang['trashbin_invalid_payload']    = 'Payload invalide — restauration impossible.';
+$lang['trashbin_restore_failed']     = 'Échec de la restauration.';
+$lang['trashbin_purged']             = 'Élément supprimé définitivement.';
+$lang['trashbin_emptied']            = 'Corbeille vidée.';
+$lang['trashbin_retention_saved']    = 'Rétention mise à jour.';
+$lang['trashbin_confirm_empty']      = 'Supprimer définitivement tous les éléments de la corbeille ?';
+$lang['trashbin_confirm_purge']      = 'Supprimer cet élément définitivement ?';

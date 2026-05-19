@@ -1,0 +1,21 @@
+<?php
+$lang['trashbin_menu']               = 'Trash';
+$lang['trashbin_intro']              = 'Deleted records are kept here for %s day(s). Click Restore to bring one back, or empty the trash to purge everything immediately.';
+$lang['trashbin_filter']             = 'Filter';
+$lang['trashbin_all_types']          = 'All types';
+$lang['trashbin_retention_label']    = 'Retention (days)';
+$lang['trashbin_save']               = 'Save';
+$lang['trashbin_empty']              = 'Empty trash';
+$lang['trashbin_empty_state']        = 'Nothing in the trash. Deleted records will appear here for 30 days.';
+$lang['trashbin_deleted_by']         = 'Deleted by';
+$lang['trashbin_restore']            = 'Restore';
+$lang['trashbin_restored']           = 'Record restored.';
+$lang['trashbin_already_restored']   = 'This record was already restored.';
+$lang['trashbin_unknown_type']       = 'Unknown entity type.';
+$lang['trashbin_invalid_payload']    = 'Invalid payload — cannot restore.';
+$lang['trashbin_restore_failed']     = 'Restore failed.';
+$lang['trashbin_purged']             = 'Record permanently deleted.';
+$lang['trashbin_emptied']            = 'Trash emptied.';
+$lang['trashbin_retention_saved']    = 'Retention updated.';
+$lang['trashbin_confirm_empty']      = 'Permanently delete every record in the trash?';
+$lang['trashbin_confirm_purge']      = 'Permanently delete this record?';
